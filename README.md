@@ -4,6 +4,12 @@ Predicts whether a flight leaving New York will arrive **more than 15 minutes la
 
 **Live app:** https://flight-delay-ann-akm6g9tdiwhwsuyn79nezu.streamlit.app/
 
+## App screenshot
+
+<p align="center">
+  <img width="481" alt="Flight delay prediction Streamlit app" src="https://github.com/user-attachments/assets/2077c433-5fe1-4585-8533-47f38a5164dc" />
+</p>
+
 ## Problem
 
 Binary classification with imbalanced classes: `0` = on time, `1` = delayed. Only information known before departure is used.
